@@ -33,6 +33,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 - Tradução e dublagem: [@GuhClemente](https://youtube.com/@GuhClemente)
 - Feito sobre a tradução em inglês 1.0.1 da equipe JunkerHQ.
 - As vozes em português são feitas com inteligência artificial.
+- **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/Policenauts-Saturn-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *Policenauts*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 - O jogo não vem junto e não será distribuído aqui.
 
